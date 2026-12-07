@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#070616">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <title>dll — удалённая оптимизация ПК за 90 минут</title>
+    <meta name="description" content="Инженеры dll ускорят ваш ПК удалённо: +25% FPS, −10 °C, гарантия возврата денег.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <section class="hero">
+            <div><span class="badge">Удалённая оптимизация ПК</span>
+                <h1>Ваш ПК теряет до 35% FPS. Вернём их за 90 минут — или вернём деньги</h1>
+                <p class="lead">Удалённая настройка Windows, драйверов и охлаждения. Вы смотрите каждое действие
+                    инженера на своём экране.</p>
+                <p class="mt"><a class="btn" href="#quiz">Запустить диагностику за 60 секунд</a></p>
+                <div class="stats">
+                    <div><b>90 мин</b><span>время работы</span></div>
+                    <div><b>100%</b><span>гарантия возврата</span></div>
+                    <div><b>+25%</b><span>средний прирост FPS</span></div>
+                </div>
+            </div>
+            <div class="vp"><canvas id="c" aria-label="3D-модель процессора"></canvas></div>
+        </section>
+        <section class="s" id="quiz">
+            <h2>Диагностика: насколько ускорится ваш ПК</h2>
+            <div class="card" id="qz"></div>
+        </section>
+        <section class="s">
+            <h2>Три направления оптимизации</h2>
+            <div class="grid">
+                <a class="card" href="services.html#basic">
+                    <p class="tag">Basic Start · 45 мин</p>
+                    <h3>Чистая система</h3>
+                    <p>Автозагрузка, службы, драйверы: загрузка быстрее на 40%.</p>
+                </a>
+                <a class="card" href="services.html#pro">
+                    <p class="tag">Esports PRO · 90 мин</p>
+                    <h3>Игровой FPS</h3>
+                    <p>+25% среднего FPS и −20 мс отклика ввода.</p>
+                </a>
+                <a class="card" href="services.html#max">
+                    <p class="tag">Maximum Custom · 180 мин</p>
+                    <h3>Предел железа</h3>
+                    <p>Андервольтинг, тайминги, BIOS: максимум без потери стабильности.</p>
+                </a>
+            </div>
+        </section>
+        <section class="s">
+            <h2>Из базы знаний</h2>
+            <div class="grid" id="arts"></div>
+        </section>
+    </main>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/effects.js"></script>
+    <script src="js/logo-data.js"></script>
+    <script src="js/three-scene.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>

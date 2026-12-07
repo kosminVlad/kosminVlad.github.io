@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#070616">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <title>Бесплатный аудит ПК — dll</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <h1>Узнайте «здоровье» вашего ПК за 2 минуты</h1>
+        <div class="card" id="q"></div>
+        <div class="card res" id="res" hidden></div>
+        <h2>Бесплатная экспресс-диагностика 10 минут</h2>
+        <div class="card">
+            <p class="tag">Места по акции закрываются через</p>
+            <div class="timer" id="cd" role="timer">15:00</div><input id="on" placeholder="Имя"><input id="oc"
+                placeholder="Telegram или телефон"><select id="tm">
+                <option>Сегодня, ближайшее окно</option>
+                <option>Сегодня вечером</option>
+                <option>Завтра утром</option>
+            </select><button class="btn" onclick="sendOrder('Бесплатная диагностика 10 мин',$('#tm').value)">Записаться
+                бесплатно</button>
+        </div>
+        <h2>Бесплатные утилиты диагностики</h2>
+        <div class="grid">
+            <a class="card" rel="sponsored noopener" target="_blank" href="https://www.hwinfo.com">
+                <h3>HWiNFO</h3>
+                <p>Датчики температур и частот.</p>
+            </a>
+            <a class="card" rel="sponsored noopener" target="_blank"
+                href="https://crystalmark.info/en/software/crystaldiskinfo/">
+                <h3>CrystalDiskInfo</h3>
+                <p>Состояние SSD и HDD.</p>
+            </a>
+            <a class="card" rel="sponsored noopener" target="_blank" href="https://www.resplendence.com/latencymon">
+                <h3>LatencyMon</h3>
+                <p>Задержки драйверов и DPC.</p>
+            </a>
+            <a class="card" rel="sponsored noopener" target="_blank" href="https://www.ocbase.com">
+                <h3>OCCT</h3>
+                <p>Тест стабильности и питания.</p>
+            </a>
+        </div>
+    </main>
+    <script src="js/layout.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/effects.js"></script>
+    <script src="js/check.js"></script>
+</body>
+
+</html>
